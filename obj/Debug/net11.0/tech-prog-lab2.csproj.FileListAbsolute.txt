@@ -1,0 +1,16 @@
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/tech-prog-lab2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/tech-prog-lab2.AssemblyInfoInputs.cache
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/tech-prog-lab2.AssemblyInfo.cs
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/tech-prog-lab2.csproj.CoreCompileInputs.cache
+/Users/suhrobmustafaev/tech-prog-lab2/bin/Debug/net11.0/tech-prog-lab2
+/Users/suhrobmustafaev/tech-prog-lab2/bin/Debug/net11.0/tech-prog-lab2.deps.json
+/Users/suhrobmustafaev/tech-prog-lab2/bin/Debug/net11.0/tech-prog-lab2.runtimeconfig.json
+/Users/suhrobmustafaev/tech-prog-lab2/bin/Debug/net11.0/tech-prog-lab2.runtimeconfig.dev.json
+/Users/suhrobmustafaev/tech-prog-lab2/bin/Debug/net11.0/tech-prog-lab2.dll
+/Users/suhrobmustafaev/tech-prog-lab2/bin/Debug/net11.0/tech-prog-lab2.pdb
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/tech-prog-lab2.dll
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/refint/tech-prog-lab2.dll
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/tech-prog-lab2.pdb
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/tech-prog-lab2.genruntimeconfig.cache
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/ref/tech-prog-lab2.dll
+/Users/suhrobmustafaev/tech-prog-lab2/obj/Debug/net11.0/tech-pro.8B11C51B.Up2Date
